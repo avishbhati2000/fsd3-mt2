@@ -1,3 +1,7 @@
+Backend url: https://campus-event-backend-0imr.onrender.com
+Frontend Url: https://campus-event-frontend-0gkd.onrender.com
+
+
 # Campus Event Registration System
 
 The Campus Event Registration System is a full-stack application for managing campus events and student sign-ups. Staff can create and delete events, register students for available events, and review registrations with their selected event details.
