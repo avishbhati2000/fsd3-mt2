@@ -1,0 +1,26 @@
+# Local environment and credential files
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.*
+secrets.*
+*.credentials
+*.secret
+
+# Dependencies, caches, and generated output
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+out/
+*.log
+*.tsbuildinfo
