@@ -1,5 +1,6 @@
-Backend url: https://campus-event-backend-0imr.onrender.com
-Frontend Url: https://campus-event-frontend-0gkd.onrender.com
+
+- Frontend Url: https://campus-event-frontend-0gkd.onrender.com
+- Backend url: https://campus-event-backend-0imr.onrender.com
 
 
 # Campus Event Registration System
